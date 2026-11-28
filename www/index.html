@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Shopify</title>
+
+  <!-- Tailwind CSS para o visual -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+
+  <script>
+    const DEFAULT_LOGO_URI = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAAGQCAYAAACAvzbMAAAQAElEQVR4Aey9B4BlSVkv/qs68caO0xN3ZjNLDkvOS1JWRYK76gIKgoggSDI/n+0TBVHxPVR0Tas+BP6jKPIUUdAFkZzDAsvmnTzT8eaTqv6/79y+PT1pd0JPh+lzur5Tueqrr875fvVV3Xtbo7gKCRQSKCRQSKCQwFlIoACQsxBaUaWQQCGBQgKFBIACQIqnoJDAakmg6LeQwDqXQAEg63wCC/YLCRQSKCSwWhIoAGS1JF/0W0igkEAhgXUugXUMIOtc8gX7hQQKCRQSWOcSKABknU9gwX4hgUIChQRWSwIFgKyW5It+CwmsYwkUrBcSEAkUACJSKKiQQCGBQgKFBM5YAgWAnLHIigqFBAoJFBIoJCASKABEpLDSVPRXSKCQQCGBC0ACBYBcAJNYDKGQQCGBQgKrIYECQFZD6kWfhQQKCayWBIp+l1ECBYAsozCLpgoJFBIoJLCRJFAAyEaa7WKshQQKCRQSWEYJFACyjMLcCE0VYywkUEigkMBAAgWADCRR+IUECgkUEigkcEYSKADkjMRVFC4kUEigkMBqSWDt9VsAyNqbk4KjQgKFBAoJrAsJFACyLqapYLKQQCGBQgJrTwIFgKy9OSk4Oj8SKFotJFBIYJklUADIMgu0aK6QQCGBQgIbRQIFgGyUmS7GWUigkEAhgWWWwGkDyDL3WzRXSKCQQCGBQgLrXAIFgKzzCSzYLyRQSKCQwGpJoACQ1ZJ80W8hgdOWQFGwkMDalEABIGtzXgquCgkUEigksOYlUADImp+igsFCAoUECgmsTQlsBABZm5IvuCokUEigkMA6l0ABIOt8Agv2CwkUEigksFoSKABktSRf9FtIYCNIoBjjBS2BAkAu6OktBldIoJBAIYHzJ4ECQM6fbIuWCwkUEigkcEFLoACQNT29BXOFBAoJFBJYuxIoAGTtzk3BWSGBQgKFBNa0BAoAWdPTUzBXSKCQwGpJoOj3/iVQAMj9y6goUUigkEAhgUICJ5FAASAnEUqRVEigkEAhgUIC9y+BAkDuX0ZFibORQFGnkEAhgQteAgWAXPBTXAywkEAhgUIC50cCBYCcH7kWrRYSKCRQSGC1JLBi/RYAsmKiLjoqJFBIoJDAhSWBAkAurPksRlNIoJBAIYEVk0ABICsm6qKj9SKBgs9CAoUETk8CBYCcnpyKUoUECgkUEigkcJwECgA5TiBFtJBAIYFCAoUETk8Cyw8gp9dvUaqQQCGBQgKFBNa5BAoAWecTWLB/agnceOON3l/8xc/X3v23vzjy53/+xlEhCd900xuG3/We19X/aPdk9aabJsPJycniPTi1GIucQgKnlEDx4pxSNEXGepTATf/4huEbd79q55/s/qkHTXv//qi98Xeed7B5y0vuze54xV3Z7a/eO/+NV90e3fbKfa1bf3zf1KdvuNd+6QXO9q8+9Xff8/IH/fHuV2+/8cZXeetx3As8F14hgRWVQAEgKyruorPzIYF3//NPj7zv5jdc/La/ev7VR9q3XzOb7nlt0+x9q1/vvbsyYX+juln/Sm0CPzc0od80tMV5S32z+vn6hPfL9S3O/xjZ7Pz60Gb7f2K1/50zvT2/cNA5+Jzff9/LLr7p5snwfPBatFlI4EKSQAEgF9JsbqCx/M2//U7lLz/4pot+//0//KjZ6Xueu/fQHT/rlHtvhR/9plvOXoGg933lYfdRTphc4vrJZsdPN+kgGXPCdNwJzCY/MFs831zUaE9f4ZX0w8bGa9cEJX2D0tFvZmn3l/
